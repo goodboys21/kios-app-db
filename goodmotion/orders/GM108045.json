@@ -6,11 +6,24 @@
   "fee": 1055,
   "total": 4555,
   "ip_address": "103.124.137.83",
-  "status": "processing",
+  "status": "success",
   "payment_ref_no": "GM108045",
   "payment_url": "https://www.goodmotion.id/invoice/GM108045",
   "qr_url": "https://n.uguu.se/ZhUBOZggqKgA.png",
   "qr_image": "https://n.uguu.se/ZhUBOZggqKgA.png",
   "created_at": "2026-11-29T03:24:14.973Z",
-  "expired_at": "2026-11-29T03:29:10.861Z"
+  "expired_at": "2026-11-29T03:29:10.861Z",
+  "paid_at": "2026-11-29T03:25:02.819Z",
+  "email_sent": true,
+  "delivered_account": {
+    "original_email": "gmvq2075@olipii.com",
+    "status": "PREMIUM ACTIVE"
+  },
+  "payment_method": "QRIS",
+  "verified_by": "Topupkuota",
+  "raw_payload": {
+    "id": "GM108045",
+    "amount": 4555,
+    "status": "success"
+  }
 }

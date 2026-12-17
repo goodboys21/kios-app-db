@@ -1,16 +1,6 @@
 {
   "pending_orders": [
     {
-      "order_id": "GM110703",
-      "email": "contoh@gmail.com",
-      "product_name": "Alight Motion [1 Tahun]",
-      "total": 4325,
-      "created_at": "2026-12-17T15:25:28.710Z",
-      "expired_at": "2026-12-17T15:30:28.710Z",
-      "payment_ref_no": "GM110703",
-      "qr_url": "https://raw.githubusercontent.com/bagus-api/storage/main/p6YxNGuztopW.png"
-    },
-    {
       "order_id": "GM110704",
       "email": "contoh@gmail.com",
       "product_name": "Alight Motion [1 Tahun]",

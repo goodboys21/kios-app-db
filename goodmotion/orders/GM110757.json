@@ -6,11 +6,24 @@
   "fee": 599,
   "total": 4099,
   "ip_address": "157.15.62.129",
-  "status": "processing",
+  "status": "success",
   "payment_ref_no": "GM110757",
   "payment_url": "https://www.goodmotion.zone.id/invoice/GM110757",
   "qr_url": "https://raw.githubusercontent.com/bagus-api/storage/main/xzWmJougHwmO.png",
   "qr_image": "https://raw.githubusercontent.com/bagus-api/storage/main/xzWmJougHwmO.png",
   "created_at": "2026-12-18T06:48:24.300Z",
-  "expired_at": "2026-12-18T06:53:19.432Z"
+  "expired_at": "2026-12-18T06:53:19.432Z",
+  "paid_at": "2026-12-18T06:49:33.429Z",
+  "email_sent": true,
+  "delivered_account": {
+    "original_email": "gmprwts0@olipii.com",
+    "status": "PREMIUM ACTIVE"
+  },
+  "payment_method": "QRIS",
+  "verified_by": "Topupkuota",
+  "raw_payload": {
+    "id": "GM110757",
+    "amount": 4099,
+    "status": "success"
+  }
 }

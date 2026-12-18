@@ -1,24 +1,3 @@
 {
-  "pending_orders": [
-    {
-      "order_id": "GM110744",
-      "email": "bocchi0ou@gmail.com",
-      "product_name": "Alight Motion [1 Tahun]",
-      "total": 4198,
-      "created_at": "2026-12-18T04:45:23.072Z",
-      "expired_at": "2026-12-18T04:50:16.301Z",
-      "payment_ref_no": "GM110744",
-      "qr_url": "https://raw.githubusercontent.com/bagus-api/storage/main/UAiDXw2RZEMN.png"
-    },
-    {
-      "order_id": "GM110745",
-      "email": "bocchi0ou@gmail.com",
-      "product_name": "Alight Motion [1 Tahun]",
-      "total": 4913,
-      "created_at": "2026-12-18T04:45:36.023Z",
-      "expired_at": "2026-12-18T04:50:30.339Z",
-      "payment_ref_no": "GM110745",
-      "qr_url": "https://raw.githubusercontent.com/bagus-api/storage/main/gLzyGismh4Rn.png"
-    }
-  ]
+  "pending_orders": []
 }

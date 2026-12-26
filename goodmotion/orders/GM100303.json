@@ -1,29 +1,16 @@
 {
   "order_id": "GM100303",
-  "email": "kingashura696@gmail.com",
+  "email": "kael0223344@gmail.com",
   "product_name": "Alight Motion [1 Tahun]",
   "price": 3500,
-  "fee": 861,
-  "total": 4361,
-  "ip_address": "157.66.128.181",
-  "status": "success",
+  "fee": 730,
+  "total": 4230,
+  "ip_address": "140.213.1.251",
+  "status": "pending",
   "payment_ref_no": "GM100303",
-  "payment_url": "https://www.goodmotion.id/invoice/GM100303",
-  "qr_url": "https://www.goodpay.zone.id/qris/00020101021126670016COM.NOBUBANK.WWW01189360050300000903190214261012000018000303UMI51440014ID.CO.QRIS.WWW0215ID10266146760330303UMI520448125303360540443615802ID5913GOOD%20DIGICELL6008PEMALANG61055236562070703A01630489B1",
-  "qr_image": "https://www.goodpay.zone.id/qris/00020101021126670016COM.NOBUBANK.WWW01189360050300000903190214261012000018000303UMI51440014ID.CO.QRIS.WWW0215ID10266146760330303UMI520448125303360540443615802ID5913GOOD%20DIGICELL6008PEMALANG61055236562070703A01630489B1",
-  "created_at": "2026-10-15T06:47:57.600Z",
-  "expired_at": "2026-10-15T06:52:52.757Z",
-  "paid_at": "2026-10-15T06:49:06.734Z",
-  "email_sent": true,
-  "delivered_account": {
-    "original_email": "gmmf328w@olipii.com",
-    "status": "PREMIUM ACTIVE"
-  },
-  "payment_method": "QRIS",
-  "verified_by": "Topupkuota",
-  "raw_payload": {
-    "id": "GM100303",
-    "amount": 4361,
-    "status": "success"
-  }
+  "payment_url": "https://www.goodmotion.zone.id/invoice/GM100303",
+  "qr_url": "https://v1.homerku.my.id/file/qris_5e9f5644740e.png",
+  "qr_image": "https://v1.homerku.my.id/file/qris_5e9f5644740e.png",
+  "created_at": "2026-12-26T05:16:11.713Z",
+  "expired_at": "2026-12-26T05:21:11.713Z"
 }

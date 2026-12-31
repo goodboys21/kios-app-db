@@ -1,29 +1,16 @@
 {
   "order_id": "GM100893",
-  "email": "kiplyalex66@gmail.com",
+  "email": "rulxtaka135@gmail.com",
   "product_name": "Alight Motion [1 Tahun]",
   "price": 3500,
-  "fee": 887,
-  "total": 4387,
-  "ip_address": "103.159.195.162",
-  "status": "success",
+  "fee": 569,
+  "total": 4069,
+  "ip_address": "103.108.31.89",
+  "status": "pending",
   "payment_ref_no": "GM100893",
-  "payment_url": "https://www.goodmotion.id/invoice/GM100893",
-  "qr_url": "https://www.gobox.my.id/file/J27dLxa1Q2c8.png",
-  "qr_image": "https://www.gobox.my.id/file/J27dLxa1Q2c8.png",
-  "created_at": "2026-10-18T11:49:41.433Z",
-  "expired_at": "2026-10-18T11:54:34.883Z",
-  "paid_at": "2026-10-18T11:50:36.149Z",
-  "email_sent": true,
-  "delivered_account": {
-    "original_email": "gm09twrt@olipii.com",
-    "status": "PREMIUM ACTIVE"
-  },
-  "payment_method": "QRIS",
-  "verified_by": "Topupkuota",
-  "raw_payload": {
-    "id": "GM100893",
-    "amount": 4387,
-    "status": "success"
-  }
+  "payment_url": "https://www.goodmotion.zone.id/invoice/GM100893",
+  "qr_url": "https://v1.homerku.my.id/file/qris_212ea3093be7.png",
+  "qr_image": "https://v1.homerku.my.id/file/qris_212ea3093be7.png",
+  "created_at": "2026-12-31T05:17:50.048Z",
+  "expired_at": "2026-12-31T05:22:50.048Z"
 }

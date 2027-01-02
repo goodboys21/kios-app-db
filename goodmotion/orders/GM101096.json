@@ -6,11 +6,24 @@
   "fee": 687,
   "total": 4187,
   "ip_address": "114.79.2.168",
-  "status": "processing",
+  "status": "success",
   "payment_ref_no": "GM101096",
   "payment_url": "https://www.goodmotion.zone.id/invoice/GM101096",
   "qr_url": "https://v1.homerku.my.id/file/qris_4b63b63aaedc.png",
   "qr_image": "https://v1.homerku.my.id/file/qris_4b63b63aaedc.png",
   "created_at": "2027-01-02T03:19:43.832Z",
-  "expired_at": "2027-01-02T03:24:43.832Z"
+  "expired_at": "2027-01-02T03:24:43.832Z",
+  "paid_at": "2027-01-02T03:21:01.133Z",
+  "email_sent": true,
+  "delivered_account": {
+    "original_email": "bagus629888733@homerku.my.id",
+    "status": "PREMIUM ACTIVE"
+  },
+  "payment_method": "QRIS",
+  "verified_by": "Topupkuota",
+  "raw_payload": {
+    "status": "success",
+    "trx_id": "GM101096",
+    "amount": 4187
+  }
 }
